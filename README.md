@@ -82,7 +82,9 @@ Sau khi cài đặt, bạn có thể gọi trực tiếp trong khung chat:
 ## 🗺️ Lộ trình nâng cấp (Roadmap)
 
 - [x] **v1:** 3 chế độ (Rep / Mở kèo / Phản biện kèm nút hạ nhiệt), 3 mức cay, khử mùi AI tiếng Việt, học văn phong 3 tầng.
-- [ ] **v2:** Sổ tự học sau những lần tranh luận/ragebait "thua" (`battle-log.md`) + chế độ **Hardcore** (phản biện nhiều hiệp sắc bén, combo 2 tin ngắn, cảnh báo hạ nhiệt tự động).
+- [ ] **v2:**
+  - Sổ tự học sau những lần tranh luận / ragebait "thua" (`references/battle-log.md`).
+  - **Chế độ Nghiêm túc (`Hardcore`):** kết hợp **mẹo tâm lý & học thuyết nhận thức** (*Cunningham's Law*, *Framing*, *Anchoring*, hỏi ngược kiểu Socrates) + **khung logic sắc bén** (*Reductio ad absurdum*, *Steelman → Bẻ lái*, bắt lỗi ngụy biện nhanh) để tạo ragebait "căng" hơn theo kiểu bình tĩnh – chặt chẽ nhiều hiệp, kèm combo 2 tin ngắn và cảnh báo hạ nhiệt tự động.
 - [ ] **v3:** Ứng dụng có giao diện (Copilot UI) đọc tin nhắn thời gian thực (Zalo / Discord / Telegram) và gợi ý câu phản bác 1 chạm.
 
 ---
